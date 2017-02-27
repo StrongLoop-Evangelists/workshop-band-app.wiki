@@ -2,7 +2,7 @@ You can initialize a LoopBack application in your terminal by typing `lb` or `lb
 
 ### What's the name of your application?
 
-```
+```bash
 ➜  workshop-band-app git:(master) lb
 
      _-----_     
