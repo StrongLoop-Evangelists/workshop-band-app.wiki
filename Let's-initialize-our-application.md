@@ -1,4 +1,4 @@
-We can initialize a LoopBack application in your terminal by typing `lb` or `lb app` and this will invoke the generator. The generator will go through a series of prompts to scaffold out your LoopBack application. Let's get started.
+We can initialize a LoopBack application in our terminal by typing `lb` or `lb app` and this will invoke the generator. The generator will go through a series of prompts to scaffold out our LoopBack application. Let's get started.
 
 ### What's the name of your application?
 
@@ -27,11 +27,11 @@ The first step is to name the application. Let's call this application `band-aid
 ? Enter name of the directory to contain the project: (band-aid) 
 ```
 
-In this step, we are simply choosing the name of the directory that we are going to build out the application into. By default, it assumes we would like to create a new directory with the same name as the application that we have given in the previous step. Hitting enter will do so, but if we want to name your directory something else, we can do so here. If we had already created a directory with the same name as our application---we are working from that directory---LoopBack will detect this and we could simply hit enter.
+In this step, we are simply choosing the name of the directory that we are going to build out the application into. By default, it assumes we would like to create a new directory with the same name as the application that we have given in the previous step. Hitting enter will do so, but if we want to name our directory something else, we can do so here. If we had already created a directory with the same name as our application---we are working from that directory---LoopBack will detect this and we could simply hit enter.
 
 In this case, our directory is `workshop-band-app` and we are creating a `band-aid` app; thus we will type `.` telling LoopBack to just build the application in the current directory.
 
-_Note:_ If you had LoopBack create the directory for you, the terminal prompt will inform you that it created the directory and has navigated into that directory for building the application.
+_Note: If we had LoopBack create the directory for us, the terminal prompt would inform us that it created the directory and has navigated into that directory for building the application._
 
 ### Which version of LoopBack would you like to use?
 
@@ -45,7 +45,7 @@ _Note:_ If you had LoopBack create the directory for you, the terminal prompt wi
 
 We will choose the current version of LoopBack, 3.x.
 
-_Note:_ While LoopBack version 2 is still being supported, it is advised to use the current version of LoopBack (`3.x`) which is chosen by default.
+_Note: While LoopBack version 2 is still being supported, it is advised to use the current version of LoopBack (`3.x`) which is chosen by default._
 
 ### What kind of application do you have in mind?
 
@@ -70,9 +70,9 @@ The user is presented with 4 options as starting points for scaffolding a LoopBa
 
 We will choose the default option as it is useful to have a built-in User model to extend from when building our model for our users.
 
-_Note: as alluded to above, it is best practice to extend base models such as `User` rather than using them directly. If you have multiple objects extending from a base model and you modify a base model, there may be adverse effects on all the models extending it._
+_Note: as alluded to above, it is best practice to extend base models such as `User` rather than using them directly. If we have multiple objects extending from a base model and we modify a base model, there may be adverse effects on all the models extending it._
 
-_Protip: in the command line, you can type `j` or `k` to navigate up or down._
+_Protip: in the command line, we can type `j` or `k` to navigate up or down._
 
 ### Scaffolding application and running `npm install`
 
@@ -102,9 +102,9 @@ I'm all done. Running npm install for you to install the required dependencies. 
 
 At this point, our application has been scaffolded and the generator runs `npm install` to retrieve all of our external dependences. This may take a moment, depending on internet connection. Do not be alarmed by the many modules that are installed: to reduce duplication of effort, Node.js has a large ecosystem of many small modules. NPM, the node package manager, handles these modules in a smart and efficient manner.
 
-Once the installation of external modules is complete, you will see a listing of these modules in a tree structure.
+Once the installation of external modules is complete, we will see a listing of these modules in a tree structure.
 
-### Handy next steps for your convenience
+### Handy next steps for our convenience
 
 ```
 Next steps:
@@ -118,6 +118,6 @@ Next steps:
 
 At this point, our application is initialized and the terminal outputs some helpful next steps to continue development. Let's jump right in and create our first model-driven API endpoint.
 
-_Note: If you asked LoopBack to create your directory, you will also be shown a step to `cd` (change directory) into the directory of your application._
+_Note: If we had asked LoopBack to create our directory, we would also be shown a step to `cd` (change directory) into the directory of our application._
 
 **Next Step:** [Create a model](01-first-model.md)
