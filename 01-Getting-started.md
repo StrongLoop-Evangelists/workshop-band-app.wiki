@@ -12,4 +12,4 @@ As mentioned previously, you will need Node.js installed on your local machine. 
 
 This will install LoopBack globally (`-g`) to your machine so you can start a LoopBack application in any directory you choose.
 
-[Let's initialize our application](Let's initialize our application).
+[Let's initialize our application](02 Let's initialize our application).
