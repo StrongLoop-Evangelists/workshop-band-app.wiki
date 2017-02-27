@@ -15,4 +15,4 @@ I have been in bands since I was young and am always wishing I had some app to h
 
 ## Get started
 
-Begin with the "What is LoopBack?" page.
+Begin with the "[What is LoopBack?](What-is-LoopBack%3F)" page.
