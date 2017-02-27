@@ -22,7 +22,7 @@ The first step is to name the application. I am going to call this application `
 
 ### Enter name of the directory to contain the project:
 
-```
+```zsh
 ? What's the name of your application? band-aid
 ? Enter name of the directory to contain the project: (band-aid) 
 ```
